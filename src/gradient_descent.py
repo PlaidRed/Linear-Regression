@@ -55,7 +55,7 @@ X = df["bmi"].to_numpy()
 y = df["target"].to_numpy()
 
 # Gradient descent configuration
-learning_rate = 0.1
+learning_rate = 1.0
 iterations = 10000
 
 # Train model
